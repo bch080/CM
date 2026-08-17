@@ -1,0 +1,14 @@
+# 模型文件：体积大不入库，运行 app.py 时会自动从 ModelScope 下载
+imagine-xl-4.0/
+
+# 生成的图片
+output/
+
+# 本地数据与缓存
+conversations.db
+__pycache__/
+*.pyc
+.idea/
+
+# 一次性临时脚本
+scripts/_expand_*.py

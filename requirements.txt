@@ -1,0 +1,10 @@
+diffusers>=0.30.0
+transformers>=4.45.0
+accelerate
+safetensors
+pillow
+torch
+modelscope>=1.0.0
+fastapi
+uvicorn
+httpx  # 冒烟测试 (scripts/smoke_test.py) 需要

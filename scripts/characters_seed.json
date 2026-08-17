@@ -1,0 +1,3830 @@
+[
+ {
+  "en": "yae miko",
+  "zh": [
+   "八重神子"
+  ],
+  "aliases": [
+   "yaemiko"
+  ],
+  "series": "genshin impact"
+ },
+ {
+  "en": "furina",
+  "zh": [
+   "芙宁娜",
+   "水神芙宁娜"
+  ],
+  "series": "genshin impact"
+ },
+ {
+  "en": "nahida",
+  "zh": [
+   "纳西妲",
+   "小草神"
+  ],
+  "series": "genshin impact"
+ },
+ {
+  "en": "nilou",
+  "zh": [
+   "妮露"
+  ],
+  "series": "genshin impact"
+ },
+ {
+  "en": "kamisato ayaka",
+  "zh": [
+   "神里绫华"
+  ],
+  "aliases": [
+   "ayaka"
+  ],
+  "series": "genshin impact"
+ },
+ {
+  "en": "yoimiya",
+  "zh": [
+   "宵宫"
+  ],
+  "series": "genshin impact"
+ },
+ {
+  "en": "klee",
+  "zh": [
+   "可莉"
+  ],
+  "series": "genshin impact"
+ },
+ {
+  "en": "qiqi",
+  "zh": [
+   "七七"
+  ],
+  "series": "genshin impact"
+ },
+ {
+  "en": "mona",
+  "zh": [
+   "莫娜"
+  ],
+  "series": "genshin impact"
+ },
+ {
+  "en": "barbara",
+  "zh": [
+   "芭芭拉"
+  ],
+  "series": "genshin impact"
+ },
+ {
+  "en": "fischl",
+  "zh": [
+   "菲谢尔"
+  ],
+  "series": "genshin impact"
+ },
+ {
+  "en": "noelle",
+  "zh": [
+   "诺艾尔"
+  ],
+  "series": "genshin impact"
+ },
+ {
+  "en": "ningguang",
+  "zh": [
+   "凝光"
+  ],
+  "series": "genshin impact"
+ },
+ {
+  "en": "beidou",
+  "zh": [
+   "北斗"
+  ],
+  "series": "genshin impact"
+ },
+ {
+  "en": "xiangling",
+  "zh": [
+   "香菱"
+  ],
+  "series": "genshin impact"
+ },
+ {
+  "en": "shenhe",
+  "zh": [
+   "申鹤"
+  ],
+  "series": "genshin impact"
+ },
+ {
+  "en": "yelan",
+  "zh": [
+   "夜兰"
+  ],
+  "series": "genshin impact"
+ },
+ {
+  "en": "eula",
+  "zh": [
+   "优菈"
+  ],
+  "series": "genshin impact"
+ },
+ {
+  "en": "venti",
+  "zh": [
+   "温迪"
+  ],
+  "series": "genshin impact"
+ },
+ {
+  "en": "zhongli",
+  "zh": [
+   "钟离"
+  ],
+  "series": "genshin impact"
+ },
+ {
+  "en": "diluc",
+  "zh": [
+   "迪卢克"
+  ],
+  "series": "genshin impact"
+ },
+ {
+  "en": "kaedehara kazuha",
+  "zh": [
+   "枫原万叶"
+  ],
+  "aliases": [
+   "kazuha"
+  ],
+  "series": "genshin impact"
+ },
+ {
+  "en": "kamisato ayato",
+  "zh": [
+   "神里绫人"
+  ],
+  "aliases": [
+   "ayato"
+  ],
+  "series": "genshin impact"
+ },
+ {
+  "en": "raiden shogun",
+  "zh": [
+   "雷电将军"
+  ],
+  "aliases": [
+   "raiden"
+  ],
+  "series": "genshin impact"
+ },
+ {
+  "en": "ganyu",
+  "zh": [
+   "甘雨"
+  ],
+  "series": "genshin impact"
+ },
+ {
+  "en": "keqing",
+  "zh": [
+   "刻晴"
+  ],
+  "series": "genshin impact"
+ },
+ {
+  "en": "hu tao",
+  "zh": [
+   "胡桃"
+  ],
+  "series": "genshin impact"
+ },
+ {
+  "en": "kafka",
+  "zh": [
+   "卡芙卡"
+  ],
+  "series": "honkai: star rail"
+ },
+ {
+  "en": "silver wolf",
+  "zh": [
+   "银狼"
+  ],
+  "series": "honkai: star rail"
+ },
+ {
+  "en": "seele",
+  "zh": [
+   "希儿"
+  ],
+  "series": "honkai: star rail"
+ },
+ {
+  "en": "bronya",
+  "zh": [
+   "布洛妮娅",
+   "板鸭"
+  ],
+  "series": "honkai: star rail"
+ },
+ {
+  "en": "fu xuan",
+  "zh": [
+   "符玄"
+  ],
+  "series": "honkai: star rail"
+ },
+ {
+  "en": "jingliu",
+  "zh": [
+   "镜流"
+  ],
+  "series": "honkai: star rail"
+ },
+ {
+  "en": "march 7th",
+  "zh": [
+   "三月七"
+  ],
+  "aliases": [
+   "march7th"
+  ],
+  "series": "honkai: star rail"
+ },
+ {
+  "en": "asta",
+  "zh": [
+   "艾丝妲"
+  ],
+  "series": "honkai: star rail"
+ },
+ {
+  "en": "herta",
+  "zh": [
+   "黑塔"
+  ],
+  "series": "honkai: star rail"
+ },
+ {
+  "en": "natasha",
+  "zh": [
+   "娜塔莎"
+  ],
+  "series": "honkai: star rail"
+ },
+ {
+  "en": "pela",
+  "zh": [
+   "佩拉"
+  ],
+  "series": "honkai: star rail"
+ },
+ {
+  "en": "serval",
+  "zh": [
+   "希露瓦"
+  ],
+  "series": "honkai: star rail"
+ },
+ {
+  "en": "clara",
+  "zh": [
+   "克拉拉"
+  ],
+  "series": "honkai: star rail"
+ },
+ {
+  "en": "sushang",
+  "zh": [
+   "素裳"
+  ],
+  "series": "honkai: star rail"
+ },
+ {
+  "en": "tingyun",
+  "zh": [
+   "停云"
+  ],
+  "series": "honkai: star rail"
+ },
+ {
+  "en": "bailu",
+  "zh": [
+   "白露"
+  ],
+  "series": "honkai: star rail"
+ },
+ {
+  "en": "topaz",
+  "zh": [
+   "托帕"
+  ],
+  "series": "honkai: star rail"
+ },
+ {
+  "en": "ruan mei",
+  "zh": [
+   "阮梅",
+   "阮·梅"
+  ],
+  "series": "honkai: star rail"
+ },
+ {
+  "en": "black swan",
+  "zh": [
+   "黑天鹅"
+  ],
+  "series": "honkai: star rail"
+ },
+ {
+  "en": "acheron",
+  "zh": [
+   "黄泉"
+  ],
+  "series": "honkai: star rail"
+ },
+ {
+  "en": "firefly",
+  "zh": [
+   "流萤"
+  ],
+  "series": "honkai: star rail"
+ },
+ {
+  "en": "robin",
+  "zh": [
+   "知更鸟"
+  ],
+  "series": "honkai: star rail"
+ },
+ {
+  "en": "kiana",
+  "zh": [
+   "琪亚娜"
+  ],
+  "series": "honkai impact 3rd"
+ },
+ {
+  "en": "mei",
+  "zh": [
+   "芽衣",
+   "雷电芽衣"
+  ],
+  "series": "honkai impact 3rd"
+ },
+ {
+  "en": "fu hua",
+  "zh": [
+   "符华"
+  ],
+  "series": "honkai impact 3rd"
+ },
+ {
+  "en": "elysia",
+  "zh": [
+   "爱莉希雅"
+  ],
+  "series": "honkai impact 3rd"
+ },
+ {
+  "en": "himeko",
+  "zh": [
+   "姬子"
+  ],
+  "series": "honkai impact 3rd"
+ },
+ {
+  "en": "yae sakura",
+  "zh": [
+   "八重樱"
+  ],
+  "series": "honkai impact 3rd"
+ },
+ {
+  "en": "theresa",
+  "zh": [
+   "德丽莎"
+  ],
+  "series": "honkai impact 3rd"
+ },
+ {
+  "en": "rita",
+  "zh": [
+   "丽塔"
+  ],
+  "series": "honkai impact 3rd"
+ },
+ {
+  "en": "durandal",
+  "zh": [
+   "幽兰黛尔"
+  ],
+  "series": "honkai impact 3rd"
+ },
+ {
+  "en": "miyabi",
+  "zh": [
+   "星见雅"
+  ],
+  "aliases": [
+   "souka"
+  ],
+  "series": "zenless zone zero"
+ },
+ {
+  "en": "ellen",
+  "zh": [
+   "艾莲"
+  ],
+  "series": "zenless zone zero"
+ },
+ {
+  "en": "zhu yuan",
+  "zh": [
+   "朱鸢"
+  ],
+  "series": "zenless zone zero"
+ },
+ {
+  "en": "qingyi",
+  "zh": [
+   "青衣"
+  ],
+  "series": "zenless zone zero"
+ },
+ {
+  "en": "nicole",
+  "zh": [
+   "妮可"
+  ],
+  "series": "zenless zone zero"
+ },
+ {
+  "en": "anby",
+  "zh": [
+   "安比"
+  ],
+  "series": "zenless zone zero"
+ },
+ {
+  "en": "nekomata",
+  "zh": [
+   "猫又"
+  ],
+  "series": "zenless zone zero"
+ },
+ {
+  "en": "corin",
+  "zh": [
+   "珂蕾妲"
+  ],
+  "series": "zenless zone zero"
+ },
+ {
+  "en": "soukaku",
+  "zh": [
+   "苍角"
+  ],
+  "series": "zenless zone zero"
+ },
+ {
+  "en": "rina",
+  "zh": [
+   "丽娜"
+  ],
+  "series": "zenless zone zero"
+ },
+ {
+  "en": "jane doe",
+  "zh": [
+   "简",
+   "简·杜",
+   "简杜"
+  ],
+  "series": "zenless zone zero"
+ },
+ {
+  "en": "burnice",
+  "zh": [
+   "柏妮思"
+  ],
+  "series": "zenless zone zero"
+ },
+ {
+  "en": "texas",
+  "zh": [
+   "德克萨斯"
+  ],
+  "series": "arknights"
+ },
+ {
+  "en": "exusiai",
+  "zh": [
+   "能天使"
+  ],
+  "series": "arknights"
+ },
+ {
+  "en": "angelina",
+  "zh": [
+   "安洁莉娜"
+  ],
+  "series": "arknights"
+ },
+ {
+  "en": "ch'en",
+  "zh": [
+   "陈",
+   "陈晖洁"
+  ],
+  "aliases": [
+   "chen"
+  ],
+  "series": "arknights"
+ },
+ {
+  "en": "skadi",
+  "zh": [
+   "斯卡蒂"
+  ],
+  "series": "arknights"
+ },
+ {
+  "en": "specter",
+  "zh": [
+   "幽灵鲨"
+  ],
+  "series": "arknights"
+ },
+ {
+  "en": "ifrit",
+  "zh": [
+   "伊芙利特"
+  ],
+  "series": "arknights"
+ },
+ {
+  "en": "siege",
+  "zh": [
+   "推进之王"
+  ],
+  "series": "arknights"
+ },
+ {
+  "en": "lappland",
+  "zh": [
+   "拉普兰德"
+  ],
+  "series": "arknights"
+ },
+ {
+  "en": "silverash",
+  "zh": [
+   "银灰"
+  ],
+  "series": "arknights"
+ },
+ {
+  "en": "kal'tsit",
+  "zh": [
+   "凯尔希"
+  ],
+  "series": "arknights"
+ },
+ {
+  "en": "amiya",
+  "zh": [
+   "阿米娅"
+  ],
+  "series": "arknights"
+ },
+ {
+  "en": "rosmontis",
+  "zh": [
+   "迷迭香"
+  ],
+  "series": "arknights"
+ },
+ {
+  "en": "nearl",
+  "zh": [
+   "临光"
+  ],
+  "series": "arknights"
+ },
+ {
+  "en": "shining",
+  "zh": [
+   "闪灵"
+  ],
+  "series": "arknights"
+ },
+ {
+  "en": "nightingale",
+  "zh": [
+   "夜莺"
+  ],
+  "series": "arknights"
+ },
+ {
+  "en": "eunectes",
+  "zh": [
+   "森蚺"
+  ],
+  "series": "arknights"
+ },
+ {
+  "en": "surtr",
+  "zh": [
+   "史尔特尔"
+  ],
+  "series": "arknights"
+ },
+ {
+  "en": "mudrock",
+  "zh": [
+   "泥岩"
+  ],
+  "series": "arknights"
+ },
+ {
+  "en": "dusk",
+  "zh": [
+   "夕"
+  ],
+  "series": "arknights"
+ },
+ {
+  "en": "saga",
+  "zh": [
+   "嵯峨"
+  ],
+  "series": "arknights"
+ },
+ {
+  "en": "hoshino",
+  "zh": [
+   "星野"
+  ],
+  "series": "blue archive"
+ },
+ {
+  "en": "shiroko",
+  "zh": [
+   "白子"
+  ],
+  "series": "blue archive"
+ },
+ {
+  "en": "hina",
+  "zh": [
+   "日奈"
+  ],
+  "series": "blue archive"
+ },
+ {
+  "en": "aru",
+  "zh": [
+   "阿露"
+  ],
+  "series": "blue archive"
+ },
+ {
+  "en": "mika",
+  "zh": [
+   "未花"
+  ],
+  "series": "blue archive"
+ },
+ {
+  "en": "kayoko",
+  "zh": [
+   "佳代子"
+  ],
+  "series": "blue archive"
+ },
+ {
+  "en": "iori",
+  "zh": [
+   "伊织"
+  ],
+  "series": "blue archive"
+ },
+ {
+  "en": "saori",
+  "zh": [
+   "纱织"
+  ],
+  "series": "blue archive"
+ },
+ {
+  "en": "azusa",
+  "zh": [
+   "梓"
+  ],
+  "series": "blue archive"
+ },
+ {
+  "en": "yuuka",
+  "zh": [
+   "优香"
+  ],
+  "series": "blue archive"
+ },
+ {
+  "en": "noa",
+  "zh": [
+   "诺亚"
+  ],
+  "series": "blue archive"
+ },
+ {
+  "en": "alice",
+  "zh": [
+   "爱丽丝"
+  ],
+  "series": "blue archive"
+ },
+ {
+  "en": "hifumi",
+  "zh": [
+   "日富美"
+  ],
+  "series": "blue archive"
+ },
+ {
+  "en": "hanako",
+  "zh": [
+   "花子"
+  ],
+  "series": "blue archive"
+ },
+ {
+  "en": "koharu",
+  "zh": [
+   "小春"
+  ],
+  "series": "blue archive"
+ },
+ {
+  "en": "reimu hakurei",
+  "zh": [
+   "博丽灵梦"
+  ],
+  "aliases": [
+   "reimu"
+  ],
+  "series": "touhou"
+ },
+ {
+  "en": "marisa kirisame",
+  "zh": [
+   "雾雨魔理沙"
+  ],
+  "aliases": [
+   "marisa"
+  ],
+  "series": "touhou"
+ },
+ {
+  "en": "sanae kochiya",
+  "zh": [
+   "东风谷早苗"
+  ],
+  "aliases": [
+   "sanae"
+  ],
+  "series": "touhou"
+ },
+ {
+  "en": "patchouli knowledge",
+  "zh": [
+   "帕秋莉"
+  ],
+  "aliases": [
+   "patchouli"
+  ],
+  "series": "touhou"
+ },
+ {
+  "en": "alice margatroid",
+  "zh": [
+   "爱丽丝·玛格特罗伊德",
+   "爱丽丝玛格特罗伊德"
+  ],
+  "aliases": [
+   "alice"
+  ],
+  "series": "touhou"
+ },
+ {
+  "en": "youmu konpaku",
+  "zh": [
+   "魂魄妖梦"
+  ],
+  "aliases": [
+   "youmu"
+  ],
+  "series": "touhou"
+ },
+ {
+  "en": "yuyuko saigyouji",
+  "zh": [
+   "西行寺幽幽子"
+  ],
+  "aliases": [
+   "yuyuko"
+  ],
+  "series": "touhou"
+ },
+ {
+  "en": "flandre scarlet",
+  "zh": [
+   "芙兰朵露"
+  ],
+  "aliases": [
+   "flandre"
+  ],
+  "series": "touhou"
+ },
+ {
+  "en": "sakuya izayoi",
+  "zh": [
+   "十六夜咲夜"
+  ],
+  "aliases": [
+   "sakuya"
+  ],
+  "series": "touhou"
+ },
+ {
+  "en": "cirno",
+  "zh": [
+   "琪露诺",
+   "⑨"
+  ],
+  "series": "touhou"
+ },
+ {
+  "en": "koishi komeiji",
+  "zh": [
+   "古明地恋"
+  ],
+  "aliases": [
+   "koishi"
+  ],
+  "series": "touhou"
+ },
+ {
+  "en": "satori komeiji",
+  "zh": [
+   "古明地觉"
+  ],
+  "aliases": [
+   "satori"
+  ],
+  "series": "touhou"
+ },
+ {
+  "en": "yukari yakumo",
+  "zh": [
+   "八云紫"
+  ],
+  "aliases": [
+   "yukari"
+  ],
+  "series": "touhou"
+ },
+ {
+  "en": "ran yakumo",
+  "zh": [
+   "八云蓝"
+  ],
+  "aliases": [
+   "ran"
+  ],
+  "series": "touhou"
+ },
+ {
+  "en": "chen",
+  "zh": [
+   "橙"
+  ],
+  "series": "touhou"
+ },
+ {
+  "en": "hong meiling",
+  "zh": [
+   "红美铃"
+  ],
+  "aliases": [
+   "meiling"
+  ],
+  "series": "touhou"
+ },
+ {
+  "en": "reisen udongein inaba",
+  "zh": [
+   "铃仙"
+  ],
+  "aliases": [
+   "reisen"
+  ],
+  "series": "touhou"
+ },
+ {
+  "en": "kaguya houraisan",
+  "zh": [
+   "辉夜",
+   "蓬莱山辉夜"
+  ],
+  "series": "touhou"
+ },
+ {
+  "en": "mokou fujiwara",
+  "zh": [
+   "妹红",
+   "藤原妹红"
+  ],
+  "series": "touhou"
+ },
+ {
+  "en": "remilia scarlet",
+  "zh": [
+   "蕾米莉亚",
+   "蕾米莉亚·斯卡雷特",
+   "蕾米莉亚斯卡雷特"
+  ],
+  "aliases": [
+   "remilia"
+  ],
+  "series": "touhou"
+ },
+ {
+  "en": "saber",
+  "zh": [
+   "阿尔托莉雅",
+   "呆毛王"
+  ],
+  "aliases": [
+   "artoria"
+  ],
+  "series": "fate"
+ },
+ {
+  "en": "rin tohsaka",
+  "zh": [
+   "远坂凛"
+  ],
+  "aliases": [
+   "rin"
+  ],
+  "series": "fate"
+ },
+ {
+  "en": "sakura matou",
+  "zh": [
+   "间桐樱"
+  ],
+  "aliases": [
+   "sakura"
+  ],
+  "series": "fate"
+ },
+ {
+  "en": "illya",
+  "zh": [
+   "伊莉雅"
+  ],
+  "series": "fate"
+ },
+ {
+  "en": "jeanne d'arc",
+  "zh": [
+   "贞德"
+  ],
+  "aliases": [
+   "jeanne"
+  ],
+  "series": "fate"
+ },
+ {
+  "en": "ereshkigal",
+  "zh": [
+   "埃列什基伽勒",
+   "艾蕾"
+  ],
+  "series": "fate"
+ },
+ {
+  "en": "ishtar",
+  "zh": [
+   "伊什塔尔"
+  ],
+  "series": "fate"
+ },
+ {
+  "en": "mash",
+  "zh": [
+   "玛修"
+  ],
+  "series": "fate"
+ },
+ {
+  "en": "tamamo no mae",
+  "zh": [
+   "玉藻前"
+  ],
+  "aliases": [
+   "tamamo"
+  ],
+  "series": "fate"
+ },
+ {
+  "en": "scathach",
+  "zh": [
+   "斯卡哈"
+  ],
+  "series": "fate"
+ },
+ {
+  "en": "nero",
+  "zh": [
+   "尼禄"
+  ],
+  "series": "fate"
+ },
+ {
+  "en": "mordred",
+  "zh": [
+   "莫德雷德"
+  ],
+  "series": "fate"
+ },
+ {
+  "en": "hatsune miku",
+  "zh": [
+   "初音未来"
+  ],
+  "aliases": [
+   "miku"
+  ],
+  "series": "vocaloid"
+ },
+ {
+  "en": "kagamine rin",
+  "zh": [
+   "镜音铃"
+  ],
+  "aliases": [
+   "rin"
+  ],
+  "series": "vocaloid"
+ },
+ {
+  "en": "kagamine len",
+  "zh": [
+   "镜音连"
+  ],
+  "aliases": [
+   "len"
+  ],
+  "series": "vocaloid"
+ },
+ {
+  "en": "megurine luka",
+  "zh": [
+   "巡音流歌"
+  ],
+  "aliases": [
+   "luka"
+  ],
+  "series": "vocaloid"
+ },
+ {
+  "en": "kaito",
+  "zh": [
+   "kaito"
+  ],
+  "series": "vocaloid"
+ },
+ {
+  "en": "meiko",
+  "zh": [
+   "meiko"
+  ],
+  "series": "vocaloid"
+ },
+ {
+  "en": "hitori gotou",
+  "zh": [
+   "后藤一里",
+   "小孤独"
+  ],
+  "aliases": [
+   "bocchi"
+  ],
+  "series": "bocchi the rock!"
+ },
+ {
+  "en": "ryo yamada",
+  "zh": [
+   "山田凉"
+  ],
+  "aliases": [
+   "ryo"
+  ],
+  "series": "bocchi the rock!"
+ },
+ {
+  "en": "nijika ijichi",
+  "zh": [
+   "伊地知虹夏"
+  ],
+  "aliases": [
+   "nijika"
+  ],
+  "series": "bocchi the rock!"
+ },
+ {
+  "en": "kita ikuyo",
+  "zh": [
+   "喜多郁代"
+  ],
+  "aliases": [
+   "kita"
+  ],
+  "series": "bocchi the rock!"
+ },
+ {
+  "en": "rem",
+  "zh": [
+   "蕾姆"
+  ],
+  "series": "re:zero"
+ },
+ {
+  "en": "ram",
+  "zh": [
+   "拉姆"
+  ],
+  "series": "re:zero"
+ },
+ {
+  "en": "emilia",
+  "zh": [
+   "爱蜜莉雅"
+  ],
+  "series": "re:zero"
+ },
+ {
+  "en": "beatrice",
+  "zh": [
+   "碧翠丝"
+  ],
+  "series": "re:zero"
+ },
+ {
+  "en": "echidna",
+  "zh": [
+   "艾姬多娜"
+  ],
+  "series": "re:zero"
+ },
+ {
+  "en": "elsa",
+  "zh": [
+   "艾尔莎"
+  ],
+  "series": "re:zero"
+ },
+ {
+  "en": "akemi homura",
+  "zh": [
+   "晓美焰"
+  ],
+  "aliases": [
+   "homura"
+  ],
+  "series": "madoka magica"
+ },
+ {
+  "en": "kaname madoka",
+  "zh": [
+   "鹿目圆"
+  ],
+  "aliases": [
+   "madoka"
+  ],
+  "series": "madoka magica"
+ },
+ {
+  "en": "mami tomoe",
+  "zh": [
+   "巴麻美"
+  ],
+  "aliases": [
+   "mami"
+  ],
+  "series": "madoka magica"
+ },
+ {
+  "en": "sayaka miki",
+  "zh": [
+   "美树沙耶香"
+  ],
+  "aliases": [
+   "sayaka"
+  ],
+  "series": "madoka magica"
+ },
+ {
+  "en": "sakura kyoko",
+  "zh": [
+   "佐仓杏子"
+  ],
+  "aliases": [
+   "kyoko"
+  ],
+  "series": "madoka magica"
+ },
+ {
+  "en": "hyuuga hinata",
+  "zh": [
+   "日向雏田"
+  ],
+  "aliases": [
+   "hinata"
+  ],
+  "series": "naruto"
+ },
+ {
+  "en": "haruno sakura",
+  "zh": [
+   "春野樱"
+  ],
+  "aliases": [
+   "sakura"
+  ],
+  "series": "naruto"
+ },
+ {
+  "en": "yamanaka ino",
+  "zh": [
+   "山中井野"
+  ],
+  "aliases": [
+   "ino"
+  ],
+  "series": "naruto"
+ },
+ {
+  "en": "temari",
+  "zh": [
+   "手鞠"
+  ],
+  "series": "naruto"
+ },
+ {
+  "en": "tsunade",
+  "zh": [
+   "纲手"
+  ],
+  "series": "naruto"
+ },
+ {
+  "en": "konan",
+  "zh": [
+   "小南"
+  ],
+  "series": "naruto"
+ },
+ {
+  "en": "tifa lockhart",
+  "zh": [
+   "蒂法"
+  ],
+  "aliases": [
+   "tifa"
+  ],
+  "series": "final fantasy vii"
+ },
+ {
+  "en": "aerith gainsborough",
+  "zh": [
+   "爱丽丝·盖恩斯巴勒",
+   "爱丽丝盖恩斯巴勒"
+  ],
+  "aliases": [
+   "aerith"
+  ],
+  "series": "final fantasy vii"
+ },
+ {
+  "en": "yuffie kisaragi",
+  "zh": [
+   "尤菲"
+  ],
+  "aliases": [
+   "yuffie"
+  ],
+  "series": "final fantasy vii"
+ },
+ {
+  "en": "cloud strife",
+  "zh": [
+   "克劳德"
+  ],
+  "aliases": [
+   "cloud"
+  ],
+  "series": "final fantasy vii"
+ },
+ {
+  "en": "mikasa ackerman",
+  "zh": [
+   "三笠"
+  ],
+  "aliases": [
+   "mikasa"
+  ],
+  "series": "attack on titan"
+ },
+ {
+  "en": "historia reiss",
+  "zh": [
+   "希斯特利亚"
+  ],
+  "aliases": [
+   "historia"
+  ],
+  "series": "attack on titan"
+ },
+ {
+  "en": "annie leonhart",
+  "zh": [
+   "亚妮"
+  ],
+  "aliases": [
+   "annie"
+  ],
+  "series": "attack on titan"
+ },
+ {
+  "en": "sasha braus",
+  "zh": [
+   "萨莎"
+  ],
+  "aliases": [
+   "sasha"
+  ],
+  "series": "attack on titan"
+ },
+ {
+  "en": "hange zoë",
+  "zh": [
+   "韩吉"
+  ],
+  "aliases": [
+   "hange"
+  ],
+  "series": "attack on titan"
+ },
+ {
+  "en": "tokai teio",
+  "zh": [
+   "东海帝皇"
+  ],
+  "aliases": [
+   "teio"
+  ],
+  "series": "uma musume pretty derby"
+ },
+ {
+  "en": "oguri cap",
+  "zh": [
+   "小栗帽"
+  ],
+  "aliases": [
+   "oguri"
+  ],
+  "series": "uma musume pretty derby"
+ },
+ {
+  "en": "rice shower",
+  "zh": [
+   "米浴"
+  ],
+  "series": "uma musume pretty derby"
+ },
+ {
+  "en": "urara",
+  "zh": [
+   "春乌拉拉"
+  ],
+  "series": "uma musume pretty derby"
+ },
+ {
+  "en": "gold ship",
+  "zh": [
+   "黄金船"
+  ],
+  "aliases": [
+   "goldship"
+  ],
+  "series": "uma musume pretty derby"
+ },
+ {
+  "en": "symboli rudolf",
+  "zh": [
+   "鲁道夫象征"
+  ],
+  "aliases": [
+   "rudolf"
+  ],
+  "series": "uma musume pretty derby"
+ },
+ {
+  "en": "sakura miko",
+  "zh": [
+   "樱巫女"
+  ],
+  "aliases": [
+   "miko"
+  ],
+  "series": "hololive"
+ },
+ {
+  "en": "inugami korone",
+  "zh": [
+   "戌神沁音"
+  ],
+  "aliases": [
+   "korone"
+  ],
+  "series": "hololive"
+ },
+ {
+  "en": "shirakami fubuki",
+  "zh": [
+   "白上吹雪"
+  ],
+  "aliases": [
+   "fubuki"
+  ],
+  "series": "hololive"
+ },
+ {
+  "en": "usada pekora",
+  "zh": [
+   "兔田佩克拉"
+  ],
+  "aliases": [
+   "pekora"
+  ],
+  "series": "hololive"
+ },
+ {
+  "en": "nakiri ayame",
+  "zh": [
+   "百鬼绫目"
+  ],
+  "aliases": [
+   "ayame"
+  ],
+  "series": "hololive"
+ },
+ {
+  "en": "minato aqua",
+  "zh": [
+   "湊阿库娅"
+  ],
+  "aliases": [
+   "aqua"
+  ],
+  "series": "hololive"
+ },
+ {
+  "en": "hoshimachi suisei",
+  "zh": [
+   "星街彗星"
+  ],
+  "aliases": [
+   "suisei"
+  ],
+  "series": "hololive"
+ },
+ {
+  "en": "gawr gura",
+  "zh": [
+   "噶呜·古拉",
+   "噶呜古拉"
+  ],
+  "aliases": [
+   "gura"
+  ],
+  "series": "hololive"
+ },
+ {
+  "en": "enterprise",
+  "zh": [
+   "企业"
+  ],
+  "series": "azur lane"
+ },
+ {
+  "en": "belfast",
+  "zh": [
+   "贝尔法斯特"
+  ],
+  "series": "azur lane"
+ },
+ {
+  "en": "atago",
+  "zh": [
+   "爱宕"
+  ],
+  "series": "azur lane"
+ },
+ {
+  "en": "taihou",
+  "zh": [
+   "大凤"
+  ],
+  "series": "azur lane"
+ },
+ {
+  "en": "akagi",
+  "zh": [
+   "赤城"
+  ],
+  "series": "azur lane"
+ },
+ {
+  "en": "kaga",
+  "zh": [
+   "加贺"
+  ],
+  "series": "azur lane"
+ },
+ {
+  "en": "unicorn",
+  "zh": [
+   "独角兽"
+  ],
+  "series": "azur lane"
+ },
+ {
+  "en": "hk416",
+  "zh": [
+   "hk416"
+  ],
+  "series": "girls' frontline"
+ },
+ {
+  "en": "ump45",
+  "zh": [
+   "ump45"
+  ],
+  "series": "girls' frontline"
+ },
+ {
+  "en": "m4a1",
+  "zh": [
+   "m4a1"
+  ],
+  "series": "girls' frontline"
+ },
+ {
+  "en": "vector",
+  "zh": [
+   "维克托"
+  ],
+  "series": "girls' frontline"
+ },
+ {
+  "en": "wa2000",
+  "zh": [
+   "wa2000"
+  ],
+  "series": "girls' frontline"
+ },
+ {
+  "en": "kongo",
+  "zh": [
+   "金刚"
+  ],
+  "series": "kantai collection"
+ },
+ {
+  "en": "fubuki",
+  "zh": [
+   "吹雪"
+  ],
+  "series": "kantai collection"
+ },
+ {
+  "en": "shimakaze",
+  "zh": [
+   "岛风"
+  ],
+  "series": "kantai collection"
+ },
+ {
+  "en": "akagi (kancolle)",
+  "zh": [
+   "赤城改"
+  ],
+  "series": "kantai collection"
+ },
+ {
+  "en": "koizumi hanayo",
+  "zh": [
+   "小泉花阳"
+  ],
+  "aliases": [
+   "hanayo"
+  ],
+  "series": "love live"
+ },
+ {
+  "en": "sonoda umi",
+  "zh": [
+   "园田海未"
+  ],
+  "aliases": [
+   "umi"
+  ],
+  "series": "love live"
+ },
+ {
+  "en": "minami kotori",
+  "zh": [
+   "南小鸟"
+  ],
+  "aliases": [
+   "kotori"
+  ],
+  "series": "love live"
+ },
+ {
+  "en": "nishikino maki",
+  "zh": [
+   "西木野真姬"
+  ],
+  "aliases": [
+   "maki"
+  ],
+  "series": "love live"
+ },
+ {
+  "en": "tojo nozomi",
+  "zh": [
+   "东条希"
+  ],
+  "aliases": [
+   "nozomi"
+  ],
+  "series": "love live"
+ },
+ {
+  "en": "hoshizora rin",
+  "zh": [
+   "星空凛"
+  ],
+  "aliases": [
+   "rin"
+  ],
+  "series": "love live"
+ },
+ {
+  "en": "ayase eli",
+  "zh": [
+   "绚濑绘里"
+  ],
+  "aliases": [
+   "eli"
+  ],
+  "series": "love live"
+ },
+ {
+  "en": "yazawa nico",
+  "zh": [
+   "矢泽妮可"
+  ],
+  "aliases": [
+   "nico"
+  ],
+  "series": "love live"
+ },
+ {
+  "en": "kousaka honoka",
+  "zh": [
+   "高坂穗乃果"
+  ],
+  "aliases": [
+   "honoka"
+  ],
+  "series": "love live"
+ },
+ {
+  "en": "makoto niijima",
+  "zh": [
+   "新岛真"
+  ],
+  "aliases": [
+   "makoto"
+  ],
+  "series": "persona 5"
+ },
+ {
+  "en": "ann takamaki",
+  "zh": [
+   "高卷杏"
+  ],
+  "aliases": [
+   "ann"
+  ],
+  "series": "persona 5"
+ },
+ {
+  "en": "futaba sakura",
+  "zh": [
+   "佐仓双叶"
+  ],
+  "aliases": [
+   "futaba"
+  ],
+  "series": "persona 5"
+ },
+ {
+  "en": "kasumi yoshizawa",
+  "zh": [
+   "芳泽霞"
+  ],
+  "aliases": [
+   "kasumi"
+  ],
+  "series": "persona 5"
+ },
+ {
+  "en": "chie satonaka",
+  "zh": [
+   "里中千枝"
+  ],
+  "aliases": [
+   "chie"
+  ],
+  "series": "persona"
+ },
+ {
+  "en": "megumin",
+  "zh": [
+   "惠惠"
+  ],
+  "series": "konosuba"
+ },
+ {
+  "en": "aqua (konosuba)",
+  "zh": [
+   "阿库娅"
+  ],
+  "aliases": [
+   "aqua"
+  ],
+  "series": "konosuba"
+ },
+ {
+  "en": "darkness (konosuba)",
+  "zh": [
+   "达克妮丝"
+  ],
+  "aliases": [
+   "darkness"
+  ],
+  "series": "konosuba"
+ },
+ {
+  "en": "yunyun",
+  "zh": [
+   "芸芸"
+  ],
+  "series": "konosuba"
+ },
+ {
+  "en": "eris (konosuba)",
+  "zh": [
+   "厄里斯"
+  ],
+  "aliases": [
+   "eris"
+  ],
+  "series": "konosuba"
+ },
+ {
+  "en": "asuna",
+  "zh": [
+   "亚丝娜"
+  ],
+  "series": "sword art online"
+ },
+ {
+  "en": "sinon",
+  "zh": [
+   "诗乃"
+  ],
+  "series": "sword art online"
+ },
+ {
+  "en": "alice zuberg",
+  "zh": [
+   "爱丽丝·滋贝鲁库",
+   "爱丽丝滋贝鲁库"
+  ],
+  "series": "sword art online"
+ },
+ {
+  "en": "leafa",
+  "zh": [
+   "莉法"
+  ],
+  "series": "sword art online"
+ },
+ {
+  "en": "yui",
+  "zh": [
+   "结衣"
+  ],
+  "series": "sword art online"
+ },
+ {
+  "en": "tohka yatogami",
+  "zh": [
+   "夜刀神十香"
+  ],
+  "aliases": [
+   "tohka"
+  ],
+  "series": "date a live"
+ },
+ {
+  "en": "origami tobiichi",
+  "zh": [
+   "鸢一折纸"
+  ],
+  "aliases": [
+   "origami"
+  ],
+  "series": "date a live"
+ },
+ {
+  "en": "kurumi tokisaki",
+  "zh": [
+   "时崎狂三"
+  ],
+  "aliases": [
+   "kurumi"
+  ],
+  "series": "date a live"
+ },
+ {
+  "en": "yoshino",
+  "zh": [
+   "四糸乃"
+  ],
+  "series": "date a live"
+ },
+ {
+  "en": "miku izayoi",
+  "zh": [
+   "诱宵美九"
+  ],
+  "aliases": [
+   "miku"
+  ],
+  "series": "date a live"
+ },
+ {
+  "en": "chocola",
+  "zh": [
+   "巧克力"
+  ],
+  "series": "nekopara"
+ },
+ {
+  "en": "vanilla",
+  "zh": [
+   "香草"
+  ],
+  "series": "nekopara"
+ },
+ {
+  "en": "coconut",
+  "zh": [
+   "椰子"
+  ],
+  "series": "nekopara"
+ },
+ {
+  "en": "azuki",
+  "zh": [
+   "红豆"
+  ],
+  "series": "nekopara"
+ },
+ {
+  "en": "maple",
+  "zh": [
+   "枫"
+  ],
+  "series": "nekopara"
+ },
+ {
+  "en": "cinnamon",
+  "zh": [
+   "肉桂"
+  ],
+  "series": "nekopara"
+ },
+ {
+  "en": "jinhsi",
+  "zh": [
+   "今汐"
+  ],
+  "series": "wuthering waves"
+ },
+ {
+  "en": "changli",
+  "zh": [
+   "长离"
+  ],
+  "series": "wuthering waves"
+ },
+ {
+  "en": "yinlin",
+  "zh": [
+   "吟霖"
+  ],
+  "series": "wuthering waves"
+ },
+ {
+  "en": "zhezhi",
+  "zh": [
+   "折枝"
+  ],
+  "series": "wuthering waves"
+ },
+ {
+  "en": "baizhi",
+  "zh": [
+   "白芷"
+  ],
+  "series": "wuthering waves"
+ },
+ {
+  "en": "vertin",
+  "zh": [
+   "维尔汀"
+  ],
+  "series": "reverse: 1999"
+ },
+ {
+  "en": "sonetto",
+  "zh": [
+   "索内托"
+  ],
+  "series": "reverse: 1999"
+ },
+ {
+  "en": "mori ran",
+  "zh": [
+   "毛利兰"
+  ],
+  "series": "detective conan"
+ },
+ {
+  "en": "edogawa conan",
+  "zh": [
+   "江户川柯南",
+   "柯南"
+  ],
+  "aliases": [
+   "conan"
+  ],
+  "series": "detective conan"
+ },
+ {
+  "en": "kudo shinichi",
+  "zh": [
+   "工藤新一"
+  ],
+  "aliases": [
+   "shinichi"
+  ],
+  "series": "detective conan"
+ },
+ {
+  "en": "haibara ai",
+  "zh": [
+   "灰原哀",
+   "宫野志保"
+  ],
+  "aliases": [
+   "shiho"
+  ],
+  "series": "detective conan"
+ },
+ {
+  "en": "amuro toru",
+  "zh": [
+   "安室透"
+  ],
+  "aliases": [
+   "bourbon"
+  ],
+  "series": "detective conan"
+ },
+ {
+  "en": "akai shuichi",
+  "zh": [
+   "赤井秀一"
+  ],
+  "series": "detective conan"
+ },
+ {
+  "en": "ayanami rei",
+  "zh": [
+   "绫波丽"
+  ],
+  "aliases": [
+   "rei"
+  ],
+  "series": "evangelion"
+ },
+ {
+  "en": "sohryu asuka langley",
+  "zh": [
+   "明日香",
+   "惣流·明日香·兰格雷",
+   "惣流明日香兰格雷"
+  ],
+  "aliases": [
+   "asuka"
+  ],
+  "series": "evangelion"
+ },
+ {
+  "en": "ikari shinji",
+  "zh": [
+   "碇真嗣"
+  ],
+  "aliases": [
+   "shinji"
+  ],
+  "series": "evangelion"
+ },
+ {
+  "en": "katsuragi misato",
+  "zh": [
+   "葛城美里"
+  ],
+  "aliases": [
+   "misato"
+  ],
+  "series": "evangelion"
+ },
+ {
+  "en": "nagisa kaworu",
+  "zh": [
+   "渚薰"
+  ],
+  "aliases": [
+   "kaworu"
+  ],
+  "series": "evangelion"
+ },
+ {
+  "en": "makinami mari illustrious",
+  "zh": [
+   "真希波·玛丽·伊兰崔亚斯",
+   "真希波",
+   "真希波玛丽伊兰崔亚斯"
+  ],
+  "aliases": [
+   "mari"
+  ],
+  "series": "evangelion"
+ },
+ {
+  "en": "nami",
+  "zh": [
+   "娜美"
+  ],
+  "aliases": [
+   "nami"
+  ],
+  "series": "one piece"
+ },
+ {
+  "en": "nico robin",
+  "zh": [
+   "妮可·罗宾",
+   "罗宾",
+   "妮可罗宾"
+  ],
+  "series": "one piece"
+ },
+ {
+  "en": "nefertari vivi",
+  "zh": [
+   "奈菲鲁塔丽·薇薇",
+   "薇薇",
+   "奈菲鲁塔丽薇薇"
+  ],
+  "aliases": [
+   "vivi"
+  ],
+  "series": "one piece"
+ },
+ {
+  "en": "boa hancock",
+  "zh": [
+   "波雅·汉库克",
+   "汉库克",
+   "波雅汉库克"
+  ],
+  "aliases": [
+   "hancock"
+  ],
+  "series": "one piece"
+ },
+ {
+  "en": "yamato",
+  "zh": [
+   "大和"
+  ],
+  "aliases": [
+   "yamato"
+  ],
+  "series": "one piece"
+ },
+ {
+  "en": "shirahoshi",
+  "zh": [
+   "白星"
+  ],
+  "aliases": [
+   "shirahoshi"
+  ],
+  "series": "one piece"
+ },
+ {
+  "en": "carrot",
+  "zh": [
+   "加洛特"
+  ],
+  "aliases": [
+   "carrot"
+  ],
+  "series": "one piece"
+ },
+ {
+  "en": "monkey d. luffy",
+  "zh": [
+   "蒙奇·d·路飞",
+   "路飞",
+   "蒙奇d路飞"
+  ],
+  "aliases": [
+   "luffy"
+  ],
+  "series": "one piece"
+ },
+ {
+  "en": "roronoa zoro",
+  "zh": [
+   "罗罗诺亚·索隆",
+   "索隆",
+   "罗罗诺亚索隆"
+  ],
+  "aliases": [
+   "zoro"
+  ],
+  "series": "one piece"
+ },
+ {
+  "en": "kuchiki rukia",
+  "zh": [
+   "朽木露琪亚"
+  ],
+  "aliases": [
+   "rukia"
+  ],
+  "series": "bleach"
+ },
+ {
+  "en": "inoue orihime",
+  "zh": [
+   "井上织姬"
+  ],
+  "aliases": [
+   "orihime"
+  ],
+  "series": "bleach"
+ },
+ {
+  "en": "shihouin yoruichi",
+  "zh": [
+   "四枫院夜一"
+  ],
+  "aliases": [
+   "yoruichi"
+  ],
+  "series": "bleach"
+ },
+ {
+  "en": "matsumoto rangiku",
+  "zh": [
+   "松本乱菊"
+  ],
+  "aliases": [
+   "rangiku"
+  ],
+  "series": "bleach"
+ },
+ {
+  "en": "neliel tu odelschwanck",
+  "zh": [
+   "妮莉艾露·杜·欧德修凡克",
+   "妮莉艾露",
+   "妮莉艾露杜欧德修凡克"
+  ],
+  "aliases": [
+   "nel"
+  ],
+  "series": "bleach"
+ },
+ {
+  "en": "hitsugaya toshiro",
+  "zh": [
+   "日番谷冬狮郎"
+  ],
+  "series": "bleach"
+ },
+ {
+  "en": "bulma",
+  "zh": [
+   "布尔玛"
+  ],
+  "aliases": [
+   "bulma"
+  ],
+  "series": "dragon ball"
+ },
+ {
+  "en": "chi-chi",
+  "zh": [
+   "琪琪"
+  ],
+  "aliases": [
+   "chichi"
+  ],
+  "series": "dragon ball"
+ },
+ {
+  "en": "android 18",
+  "zh": [
+   "人造人18号",
+   "18号"
+  ],
+  "aliases": [
+   "c18"
+  ],
+  "series": "dragon ball"
+ },
+ {
+  "en": "launch",
+  "zh": [
+   "兰琪"
+  ],
+  "aliases": [
+   "launch"
+  ],
+  "series": "dragon ball"
+ },
+ {
+  "en": "videl",
+  "zh": [
+   "比迪丽"
+  ],
+  "aliases": [
+   "videl"
+  ],
+  "series": "dragon ball"
+ },
+ {
+  "en": "caulifla",
+  "zh": [
+   "卡莉芙拉"
+  ],
+  "aliases": [
+   "caulifla"
+  ],
+  "series": "dragon ball"
+ },
+ {
+  "en": "kale",
+  "zh": [
+   "凯莉芙拉",
+   "开尔"
+  ],
+  "aliases": [
+   "kale"
+  ],
+  "series": "dragon ball"
+ },
+ {
+  "en": "tsukino usagi",
+  "zh": [
+   "月野兔"
+  ],
+  "aliases": [
+   "usagi",
+   "sailor moon"
+  ],
+  "series": "sailor moon"
+ },
+ {
+  "en": "mizuno ami",
+  "zh": [
+   "水野亚美"
+  ],
+  "aliases": [
+   "ami",
+   "sailor mercury"
+  ],
+  "series": "sailor moon"
+ },
+ {
+  "en": "hino rei",
+  "zh": [
+   "火野丽"
+  ],
+  "aliases": [
+   "sailor mars"
+  ],
+  "series": "sailor moon"
+ },
+ {
+  "en": "kino makoto",
+  "zh": [
+   "木野真琴"
+  ],
+  "aliases": [
+   "sailor jupiter"
+  ],
+  "series": "sailor moon"
+ },
+ {
+  "en": "aino minako",
+  "zh": [
+   "爱野美奈子"
+  ],
+  "aliases": [
+   "minako",
+   "sailor venus"
+  ],
+  "series": "sailor moon"
+ },
+ {
+  "en": "chibiusa",
+  "zh": [
+   "小小兔"
+  ],
+  "aliases": [
+   "chibiusa"
+  ],
+  "series": "sailor moon"
+ },
+ {
+  "en": "meioh setsuna",
+  "zh": [
+   "冥王雪奈"
+  ],
+  "aliases": [
+   "setsuna",
+   "sailor pluto"
+  ],
+  "series": "sailor moon"
+ },
+ {
+  "en": "tenou haruka",
+  "zh": [
+   "天王遥"
+  ],
+  "aliases": [
+   "sailor uranus"
+  ],
+  "series": "sailor moon"
+ },
+ {
+  "en": "sakura kinomoto",
+  "zh": [
+   "木之本樱",
+   "小樱"
+  ],
+  "series": "cardcaptor sakura"
+ },
+ {
+  "en": "li syaoran",
+  "zh": [
+   "李小狼"
+  ],
+  "aliases": [
+   "syaoran"
+  ],
+  "series": "cardcaptor sakura"
+ },
+ {
+  "en": "daidouji tomoyo",
+  "zh": [
+   "大道寺知世"
+  ],
+  "aliases": [
+   "tomoyo"
+  ],
+  "series": "cardcaptor sakura"
+ },
+ {
+  "en": "keroberos",
+  "zh": [
+   "可鲁贝洛斯"
+  ],
+  "aliases": [
+   "kero",
+   "kero-chan"
+  ],
+  "series": "cardcaptor sakura"
+ },
+ {
+  "en": "akagi haruko",
+  "zh": [
+   "赤木晴子"
+  ],
+  "aliases": [
+   "haruko"
+  ],
+  "series": "slam dunk"
+ },
+ {
+  "en": "sakuragi hanamichi",
+  "zh": [
+   "樱木花道"
+  ],
+  "aliases": [
+   "sakuragi"
+  ],
+  "series": "slam dunk"
+ },
+ {
+  "en": "rukawa kaede",
+  "zh": [
+   "流川枫"
+  ],
+  "aliases": [
+   "rukawa"
+  ],
+  "series": "slam dunk"
+ },
+ {
+  "en": "mitsui hisashi",
+  "zh": [
+   "三井寿"
+  ],
+  "aliases": [
+   "mitsui"
+  ],
+  "series": "slam dunk"
+ },
+ {
+  "en": "hinata shoyo",
+  "zh": [
+   "日向翔阳"
+  ],
+  "aliases": [
+   "shoyo"
+  ],
+  "series": "haikyuu!!"
+ },
+ {
+  "en": "kageyama tobio",
+  "zh": [
+   "影山飞雄"
+  ],
+  "aliases": [
+   "kageyama"
+  ],
+  "series": "haikyuu!!"
+ },
+ {
+  "en": "nishinoya yu",
+  "zh": [
+   "西谷夕"
+  ],
+  "aliases": [
+   "nishinoya"
+  ],
+  "series": "haikyuu!!"
+ },
+ {
+  "en": "oikawa toru",
+  "zh": [
+   "及川彻"
+  ],
+  "aliases": [
+   "oikawa"
+  ],
+  "series": "haikyuu!!"
+ },
+ {
+  "en": "kozume kenma",
+  "zh": [
+   "孤爪研磨"
+  ],
+  "aliases": [
+   "kenma"
+  ],
+  "series": "haikyuu!!"
+ },
+ {
+  "en": "makima",
+  "zh": [
+   "玛奇玛"
+  ],
+  "aliases": [
+   "makima"
+  ],
+  "series": "chainsaw man"
+ },
+ {
+  "en": "power",
+  "zh": [
+   "帕瓦"
+  ],
+  "aliases": [
+   "power"
+  ],
+  "series": "chainsaw man"
+ },
+ {
+  "en": "himeno",
+  "zh": [
+   "姬野"
+  ],
+  "aliases": [
+   "himeno"
+  ],
+  "series": "chainsaw man"
+ },
+ {
+  "en": "reze",
+  "zh": [
+   "蕾塞"
+  ],
+  "aliases": [
+   "reze"
+  ],
+  "series": "chainsaw man"
+ },
+ {
+  "en": "mitaka asa",
+  "zh": [
+   "三鹰朝"
+  ],
+  "aliases": [
+   "asa"
+  ],
+  "series": "chainsaw man"
+ },
+ {
+  "en": "kobeni higashiyama",
+  "zh": [
+   "东山小红"
+  ],
+  "aliases": [
+   "kobeni"
+  ],
+  "series": "chainsaw man"
+ },
+ {
+  "en": "quanxi",
+  "zh": [
+   "光熙"
+  ],
+  "aliases": [
+   "quanxi"
+  ],
+  "series": "chainsaw man"
+ },
+ {
+  "en": "hayakawa aki",
+  "zh": [
+   "早川秋"
+  ],
+  "series": "chainsaw man"
+ },
+ {
+  "en": "kageyama shigeo",
+  "zh": [
+   "影山茂夫"
+  ],
+  "aliases": [
+   "mob"
+  ],
+  "series": "mob psycho 100"
+ },
+ {
+  "en": "reigen arataka",
+  "zh": [
+   "灵幻新隆"
+  ],
+  "aliases": [
+   "reigen"
+  ],
+  "series": "mob psycho 100"
+ },
+ {
+  "en": "takane tsubomi",
+  "zh": [
+   "高岭蕾"
+  ],
+  "aliases": [
+   "tsubomi"
+  ],
+  "series": "mob psycho 100"
+ },
+ {
+  "en": "chitanda eru",
+  "zh": [
+   "千反田爱瑠"
+  ],
+  "aliases": [
+   "eru"
+  ],
+  "series": "hyouka"
+ },
+ {
+  "en": "ibara mayaka",
+  "zh": [
+   "伊原摩耶花"
+  ],
+  "aliases": [
+   "mayaka"
+  ],
+  "series": "hyouka"
+ },
+ {
+  "en": "sakurajima mai",
+  "zh": [
+   "樱岛麻衣"
+  ],
+  "aliases": [
+   "mai"
+  ],
+  "series": "rascal does not dream of bunny girl senpai"
+ },
+ {
+  "en": "koga tomoe",
+  "zh": [
+   "古贺朋绘"
+  ],
+  "aliases": [
+   "tomoe"
+  ],
+  "series": "rascal does not dream of bunny girl senpai"
+ },
+ {
+  "en": "azusagawa kaede",
+  "zh": [
+   "梓川枫"
+  ],
+  "aliases": [
+   "kaede"
+  ],
+  "series": "rascal does not dream of bunny girl senpai"
+ },
+ {
+  "en": "aisaka taiga",
+  "zh": [
+   "逢坂大河"
+  ],
+  "aliases": [
+   "taiga"
+  ],
+  "series": "toradora!"
+ },
+ {
+  "en": "kushieda minori",
+  "zh": [
+   "栉枝实乃梨"
+  ],
+  "aliases": [
+   "minori"
+  ],
+  "series": "toradora!"
+ },
+ {
+  "en": "kawashima ami",
+  "zh": [
+   "川岛亚美"
+  ],
+  "series": "toradora!"
+ },
+ {
+  "en": "miyazono kaori",
+  "zh": [
+   "宫园薰"
+  ],
+  "aliases": [
+   "kaori"
+  ],
+  "series": "your lie in april"
+ },
+ {
+  "en": "sawabe tsubaki",
+  "zh": [
+   "泽部椿"
+  ],
+  "aliases": [
+   "tsubaki"
+  ],
+  "series": "your lie in april"
+ },
+ {
+  "en": "kohaku",
+  "zh": [
+   "琥珀"
+  ],
+  "aliases": [
+   "kohaku"
+  ],
+  "series": "dr. stone"
+ },
+ {
+  "en": "ruri",
+  "zh": [
+   "琉璃"
+  ],
+  "aliases": [
+   "ruri"
+  ],
+  "series": "dr. stone"
+ },
+ {
+  "en": "katou megumi",
+  "zh": [
+   "加藤惠"
+  ],
+  "aliases": [
+   "megumi"
+  ],
+  "series": "saekano"
+ },
+ {
+  "en": "sawamura spencer eriri",
+  "zh": [
+   "泽村·斯宾塞·英梨梨",
+   "英梨梨",
+   "泽村斯宾塞英梨梨"
+  ],
+  "aliases": [
+   "eriri"
+  ],
+  "series": "saekano"
+ },
+ {
+  "en": "kasumigaoka utaha",
+  "zh": [
+   "霞之丘诗羽"
+  ],
+  "aliases": [
+   "utaha"
+  ],
+  "series": "saekano"
+ },
+ {
+  "en": "pecorine",
+  "zh": [
+   "佩可莉姆"
+  ],
+  "aliases": [
+   "pecorine",
+   "peko"
+  ],
+  "series": "princess connect! re:dive"
+ },
+ {
+  "en": "kokkoro",
+  "zh": [
+   "可可萝"
+  ],
+  "aliases": [
+   "kokkoro"
+  ],
+  "series": "princess connect! re:dive"
+ },
+ {
+  "en": "karyl",
+  "zh": [
+   "凯露"
+  ],
+  "aliases": [
+   "karyl",
+   "kyaru"
+  ],
+  "series": "princess connect! re:dive"
+ },
+ {
+  "en": "yui (princess connect)",
+  "zh": [
+   "优衣"
+  ],
+  "series": "princess connect! re:dive"
+ },
+ {
+  "en": "yukinoshita yukino",
+  "zh": [
+   "雪之下雪乃"
+  ],
+  "aliases": [
+   "yukino"
+  ],
+  "series": "oregairu"
+ },
+ {
+  "en": "yuigahama yui",
+  "zh": [
+   "由比滨结衣"
+  ],
+  "aliases": [
+   "yuigahama"
+  ],
+  "series": "oregairu"
+ },
+ {
+  "en": "isshiki iroha",
+  "zh": [
+   "一色伊吕波"
+  ],
+  "aliases": [
+   "iroha"
+  ],
+  "series": "oregairu"
+ },
+ {
+  "en": "frieren",
+  "zh": [
+   "芙莉莲"
+  ],
+  "aliases": [
+   "frieren"
+  ],
+  "series": "frieren"
+ },
+ {
+  "en": "fern",
+  "zh": [
+   "菲伦"
+  ],
+  "aliases": [
+   "fern"
+  ],
+  "series": "frieren"
+ },
+ {
+  "en": "ubel",
+  "zh": [
+   "尤贝尔"
+  ],
+  "aliases": [
+   "ubel"
+  ],
+  "series": "frieren"
+ },
+ {
+  "en": "serie",
+  "zh": [
+   "赛丽艾"
+  ],
+  "aliases": [
+   "serie"
+  ],
+  "series": "frieren"
+ },
+ {
+  "en": "roxy migurdia",
+  "zh": [
+   "洛琪希·米格路迪亚",
+   "洛琪希",
+   "洛琪希米格路迪亚"
+  ],
+  "aliases": [
+   "roxy"
+  ],
+  "series": "mushoku tensei"
+ },
+ {
+  "en": "sylphiette",
+  "zh": [
+   "希露菲叶特"
+  ],
+  "aliases": [
+   "sylphiette",
+   "sylphy"
+  ],
+  "series": "mushoku tensei"
+ },
+ {
+  "en": "eris boreas greyrat",
+  "zh": [
+   "艾莉丝·伯雷亚斯·格雷拉特",
+   "艾莉丝",
+   "艾莉丝伯雷亚斯格雷拉特"
+  ],
+  "series": "mushoku tensei"
+ },
+ {
+  "en": "ghislaine dedoldia",
+  "zh": [
+   "基列奴·泰德路迪亚",
+   "基列奴",
+   "基列奴泰德路迪亚"
+  ],
+  "aliases": [
+   "ghislaine"
+  ],
+  "series": "mushoku tensei"
+ },
+ {
+  "en": "violet evergarden",
+  "zh": [
+   "薇尔莉特·伊芙加登",
+   "薇尔莉特",
+   "薇尔莉特伊芙加登"
+  ],
+  "aliases": [
+   "violet"
+  ],
+  "series": "violet evergarden"
+ },
+ {
+  "en": "hoshii miki",
+  "zh": [
+   "星井美希"
+  ],
+  "aliases": [
+   "miki"
+  ],
+  "series": "the idolm@ster"
+ },
+ {
+  "en": "kisaragi chihaya",
+  "zh": [
+   "如月千早"
+  ],
+  "aliases": [
+   "chihaya"
+  ],
+  "series": "the idolm@ster"
+ },
+ {
+  "en": "amami haruka",
+  "zh": [
+   "天海春香"
+  ],
+  "aliases": [
+   "haruka"
+  ],
+  "series": "the idolm@ster"
+ },
+ {
+  "en": "shimamura uzuki",
+  "zh": [
+   "岛村卯月"
+  ],
+  "aliases": [
+   "uzuki"
+  ],
+  "series": "the idolm@ster"
+ },
+ {
+  "en": "honda mio",
+  "zh": [
+   "本田未央"
+  ],
+  "aliases": [
+   "mio"
+  ],
+  "series": "the idolm@ster"
+ },
+ {
+  "en": "makise kurisu",
+  "zh": [
+   "牧濑红莉栖"
+  ],
+  "aliases": [
+   "kurisu",
+   "christina"
+  ],
+  "series": "steins;gate"
+ },
+ {
+  "en": "shiina mayuri",
+  "zh": [
+   "椎名真由理"
+  ],
+  "aliases": [
+   "mayuri"
+  ],
+  "series": "steins;gate"
+ },
+ {
+  "en": "amane suzuha",
+  "zh": [
+   "阿万音铃羽"
+  ],
+  "aliases": [
+   "suzuha"
+  ],
+  "series": "steins;gate"
+ },
+ {
+  "en": "kirigiri kyouko",
+  "zh": [
+   "雾切响子"
+  ],
+  "aliases": [
+   "kirigiri"
+  ],
+  "series": "danganronpa"
+ },
+ {
+  "en": "nanami chiaki",
+  "zh": [
+   "七海千秋"
+  ],
+  "aliases": [
+   "nanami"
+  ],
+  "series": "danganronpa"
+ },
+ {
+  "en": "asahina aoi",
+  "zh": [
+   "朝日奈葵"
+  ],
+  "aliases": [
+   "aoi"
+  ],
+  "series": "danganronpa"
+ },
+ {
+  "en": "shinomiya kaguya",
+  "zh": [
+   "四宫辉夜"
+  ],
+  "aliases": [
+   "kaguya"
+  ],
+  "series": "kaguya-sama"
+ },
+ {
+  "en": "fujiwara chika",
+  "zh": [
+   "藤原千花"
+  ],
+  "aliases": [
+   "chika",
+   "fujiwara"
+  ],
+  "series": "kaguya-sama"
+ },
+ {
+  "en": "hayasaka ai",
+  "zh": [
+   "早坂爱"
+  ],
+  "aliases": [
+   "hayasaka"
+  ],
+  "series": "kaguya-sama"
+ },
+ {
+  "en": "iino miko",
+  "zh": [
+   "伊井野弥子"
+  ],
+  "aliases": [
+   "iino"
+  ],
+  "series": "kaguya-sama"
+ },
+ {
+  "en": "komi shouko",
+  "zh": [
+   "古见硝子"
+  ],
+  "aliases": [
+   "komi"
+  ],
+  "series": "komi-san"
+ },
+ {
+  "en": "osana najimi",
+  "zh": [
+   "长名驯染"
+  ],
+  "aliases": [
+   "najimi"
+  ],
+  "series": "komi-san"
+ },
+ {
+  "en": "uraraka ochako",
+  "zh": [
+   "丽日御茶子"
+  ],
+  "aliases": [
+   "ochako",
+   "uraraka"
+  ],
+  "series": "my hero academia"
+ },
+ {
+  "en": "yaoyorozu momo",
+  "zh": [
+   "八百万百"
+  ],
+  "aliases": [
+   "momo"
+  ],
+  "series": "my hero academia"
+ },
+ {
+  "en": "asui tsuyu",
+  "zh": [
+   "蛙吹梅雨"
+  ],
+  "aliases": [
+   "tsuyu"
+  ],
+  "series": "my hero academia"
+ },
+ {
+  "en": "toga himiko",
+  "zh": [
+   "渡我被身子"
+  ],
+  "aliases": [
+   "himiko"
+  ],
+  "series": "my hero academia"
+ },
+ {
+  "en": "midoriya izuku",
+  "zh": [
+   "绿谷出久"
+  ],
+  "aliases": [
+   "deku",
+   "midoriya"
+  ],
+  "series": "my hero academia"
+ },
+ {
+  "en": "bakugo katsuki",
+  "zh": [
+   "爆豪胜己"
+  ],
+  "aliases": [
+   "bakugo"
+  ],
+  "series": "my hero academia"
+ },
+ {
+  "en": "hoshino ai",
+  "zh": [
+   "星野爱"
+  ],
+  "aliases": [
+   "ai"
+  ],
+  "series": "oshi no ko"
+ },
+ {
+  "en": "hoshino ruby",
+  "zh": [
+   "星野露比"
+  ],
+  "aliases": [
+   "ruby"
+  ],
+  "series": "oshi no ko"
+ },
+ {
+  "en": "arima kana",
+  "zh": [
+   "有马加奈"
+  ],
+  "aliases": [
+   "kana"
+  ],
+  "series": "oshi no ko"
+ },
+ {
+  "en": "kurokawa akane",
+  "zh": [
+   "黑川茜"
+  ],
+  "aliases": [
+   "akane"
+  ],
+  "series": "oshi no ko"
+ },
+ {
+  "en": "forger yor",
+  "zh": [
+   "约尔·福杰",
+   "约尔",
+   "约尔福杰"
+  ],
+  "aliases": [
+   "yor"
+  ],
+  "series": "spy x family"
+ },
+ {
+  "en": "forger anya",
+  "zh": [
+   "阿尼亚·福杰",
+   "阿尼亚",
+   "阿尼亚福杰"
+  ],
+  "aliases": [
+   "anya"
+  ],
+  "series": "spy x family"
+ },
+ {
+  "en": "forger loid",
+  "zh": [
+   "劳埃德·福杰",
+   "劳埃德福杰"
+  ],
+  "aliases": [
+   "loid",
+   "twilight"
+  ],
+  "series": "spy x family"
+ },
+ {
+  "en": "misaka mikoto",
+  "zh": [
+   "御坂美琴"
+  ],
+  "aliases": [
+   "mikoto",
+   "railgun"
+  ],
+  "series": "a certain magical index"
+ },
+ {
+  "en": "misaka 10032",
+  "zh": [
+   "御坂10032号",
+   "御坂妹妹"
+  ],
+  "aliases": [
+   "misaka clone"
+  ],
+  "series": "a certain magical index"
+ },
+ {
+  "en": "index",
+  "zh": [
+   "茵蒂克丝"
+  ],
+  "aliases": [
+   "index"
+  ],
+  "series": "a certain magical index"
+ },
+ {
+  "en": "shokuhou misaki",
+  "zh": [
+   "食蜂操祈"
+  ],
+  "aliases": [
+   "misaki"
+  ],
+  "series": "a certain magical index"
+ },
+ {
+  "en": "last order",
+  "zh": [
+   "最后之作"
+  ],
+  "aliases": [
+   "last order"
+  ],
+  "series": "a certain magical index"
+ },
+ {
+  "en": "rapi",
+  "zh": [
+   "拉毗"
+  ],
+  "aliases": [
+   "rapi"
+  ],
+  "series": "nikke"
+ },
+ {
+  "en": "marian",
+  "zh": [
+   "玛丽安"
+  ],
+  "aliases": [
+   "marian"
+  ],
+  "series": "nikke"
+ },
+ {
+  "en": "snow white",
+  "zh": [
+   "白雪公主"
+  ],
+  "aliases": [
+   "snow white"
+  ],
+  "series": "nikke"
+ },
+ {
+  "en": "scarlet",
+  "zh": [
+   "红莲"
+  ],
+  "aliases": [
+   "scarlet"
+  ],
+  "series": "nikke"
+ },
+ {
+  "en": "modernia",
+  "zh": [
+   "神罚"
+  ],
+  "aliases": [
+   "modernia"
+  ],
+  "series": "nikke"
+ },
+ {
+  "en": "lyfe (snowbreak)",
+  "zh": [
+   "里芙"
+  ],
+  "aliases": [
+   "lyfe"
+  ],
+  "series": "snowbreak"
+ },
+ {
+  "en": "fenny (snowbreak)",
+  "zh": [
+   "芬妮"
+  ],
+  "aliases": [
+   "fenny"
+  ],
+  "series": "snowbreak"
+ },
+ {
+  "en": "acacia (snowbreak)",
+  "zh": [
+   "安卡希雅"
+  ],
+  "aliases": [
+   "acacia"
+  ],
+  "series": "snowbreak"
+ },
+ {
+  "en": "tess (snowbreak)",
+  "zh": [
+   "苔丝"
+  ],
+  "aliases": [
+   "tess"
+  ],
+  "series": "snowbreak"
+ },
+ {
+  "en": "camellya",
+  "zh": [
+   "椿"
+  ],
+  "aliases": [
+   "camellya"
+  ],
+  "series": "wuthering waves"
+ },
+ {
+  "en": "zani",
+  "zh": [
+   "赞妮"
+  ],
+  "aliases": [
+   "zani"
+  ],
+  "series": "wuthering waves"
+ },
+ {
+  "en": "carlotta",
+  "zh": [
+   "珂莱塔"
+  ],
+  "aliases": [
+   "carlotta"
+  ],
+  "series": "wuthering waves"
+ },
+ {
+  "en": "roccoco",
+  "zh": [
+   "洛可可"
+  ],
+  "aliases": [
+   "roccoco"
+  ],
+  "series": "wuthering waves"
+ },
+ {
+  "en": "sparkle",
+  "zh": [
+   "花火"
+  ],
+  "aliases": [
+   "sparkle"
+  ],
+  "series": "honkai: star rail"
+ },
+ {
+  "en": "jade",
+  "zh": [
+   "翡翠"
+  ],
+  "aliases": [
+   "jade"
+  ],
+  "series": "honkai: star rail"
+ },
+ {
+  "en": "kamado nezuko",
+  "zh": [
+   "灶门祢豆子",
+   "祢豆子"
+  ],
+  "aliases": [
+   "nezuko"
+  ],
+  "series": "demon slayer"
+ },
+ {
+  "en": "kamado tanjiro",
+  "zh": [
+   "灶门炭治郎",
+   "炭治郎"
+  ],
+  "aliases": [
+   "tanjiro"
+  ],
+  "series": "demon slayer"
+ },
+ {
+  "en": "agatsuma zenitsu",
+  "zh": [
+   "我妻善逸",
+   "善逸"
+  ],
+  "aliases": [
+   "zenitsu"
+  ],
+  "series": "demon slayer"
+ },
+ {
+  "en": "hashibira inosuke",
+  "zh": [
+   "嘴平伊之助",
+   "伊之助"
+  ],
+  "aliases": [
+   "inosuke"
+  ],
+  "series": "demon slayer"
+ },
+ {
+  "en": "kochou shinobu",
+  "zh": [
+   "蝴蝶忍"
+  ],
+  "aliases": [
+   "shinobu"
+  ],
+  "series": "demon slayer"
+ },
+ {
+  "en": "rengoku kyoujurou",
+  "zh": [
+   "炼狱杏寿郎"
+  ],
+  "aliases": [
+   "rengoku"
+  ],
+  "series": "demon slayer"
+ },
+ {
+  "en": "tomioka giyuu",
+  "zh": [
+   "富冈义勇"
+  ],
+  "aliases": [
+   "tomioka"
+  ],
+  "series": "demon slayer"
+ },
+ {
+  "en": "kanroji mitsuri",
+  "zh": [
+   "甘露寺蜜璃"
+  ],
+  "aliases": [
+   "mitsuri"
+  ],
+  "series": "demon slayer"
+ },
+ {
+  "en": "tsuyuri kanao",
+  "zh": [
+   "栗花落香奈乎",
+   "香奈乎"
+  ],
+  "aliases": [
+   "kanao"
+  ],
+  "series": "demon slayer"
+ },
+ {
+  "en": "tamayo",
+  "zh": [
+   "珠世"
+  ],
+  "aliases": [
+   "tamayo"
+  ],
+  "series": "demon slayer"
+ },
+ {
+  "en": "daki",
+  "zh": [
+   "堕姬"
+  ],
+  "aliases": [
+   "daki"
+  ],
+  "series": "demon slayer"
+ },
+ {
+  "en": "itadori yuji",
+  "zh": [
+   "虎杖悠仁"
+  ],
+  "aliases": [
+   "itadori",
+   "yuji"
+  ],
+  "series": "jujutsu kaisen"
+ },
+ {
+  "en": "fushiguro megumi",
+  "zh": [
+   "伏黑惠"
+  ],
+  "series": "jujutsu kaisen"
+ },
+ {
+  "en": "kugisaki nobara",
+  "zh": [
+   "钉崎野蔷薇"
+  ],
+  "aliases": [
+   "nobara"
+  ],
+  "series": "jujutsu kaisen"
+ },
+ {
+  "en": "gojo satoru",
+  "zh": [
+   "五条悟"
+  ],
+  "aliases": [
+   "gojo",
+   "satoru"
+  ],
+  "series": "jujutsu kaisen"
+ },
+ {
+  "en": "ryomen sukuna",
+  "zh": [
+   "两面宿傩",
+   "宿傩"
+  ],
+  "aliases": [
+   "sukuna"
+  ],
+  "series": "jujutsu kaisen"
+ },
+ {
+  "en": "zenin maki",
+  "zh": [
+   "禅院真希"
+  ],
+  "series": "jujutsu kaisen"
+ },
+ {
+  "en": "inumaki toge",
+  "zh": [
+   "狗卷棘"
+  ],
+  "aliases": [
+   "inumaki"
+  ],
+  "series": "jujutsu kaisen"
+ },
+ {
+  "en": "panda (jujutsu kaisen)",
+  "zh": [
+   "熊猫"
+  ],
+  "aliases": [
+   "panda"
+  ],
+  "series": "jujutsu kaisen"
+ },
+ {
+  "en": "geto suguru",
+  "zh": [
+   "夏油杰"
+  ],
+  "aliases": [
+   "geto"
+  ],
+  "series": "jujutsu kaisen"
+ },
+ {
+  "en": "nanami kento",
+  "zh": [
+   "七海建人"
+  ],
+  "series": "jujutsu kaisen"
+ },
+ {
+  "en": "okkotsu yuuta",
+  "zh": [
+   "乙骨忧太"
+  ],
+  "aliases": [
+   "yuuta"
+  ],
+  "series": "jujutsu kaisen"
+ },
+ {
+  "en": "ieiri shoko",
+  "zh": [
+   "家入硝子"
+  ],
+  "aliases": [
+   "shoko"
+  ],
+  "series": "jujutsu kaisen"
+ },
+ {
+  "en": "miwa kasumi",
+  "zh": [
+   "三轮霞"
+  ],
+  "aliases": [
+   "miwa"
+  ],
+  "series": "jujutsu kaisen"
+ },
+ {
+  "en": "horikita suzune",
+  "zh": [
+   "堀北铃音"
+  ],
+  "aliases": [
+   "horikita",
+   "suzune"
+  ],
+  "series": "classroom of the elite"
+ },
+ {
+  "en": "ayanokouji kiyotaka",
+  "zh": [
+   "绫小路清隆"
+  ],
+  "aliases": [
+   "ayanokouji",
+   "kiyotaka"
+  ],
+  "series": "classroom of the elite"
+ },
+ {
+  "en": "karuizawa kei",
+  "zh": [
+   "轻井泽惠"
+  ],
+  "aliases": [
+   "kei"
+  ],
+  "series": "classroom of the elite"
+ },
+ {
+  "en": "kushida kikyou",
+  "zh": [
+   "栉田桔梗"
+  ],
+  "aliases": [
+   "kushida"
+  ],
+  "series": "classroom of the elite"
+ },
+ {
+  "en": "sakayanagi arisu",
+  "zh": [
+   "坂柳有栖"
+  ],
+  "aliases": [
+   "arisu"
+  ],
+  "series": "classroom of the elite"
+ },
+ {
+  "en": "ichinose honami",
+  "zh": [
+   "一之濑帆波"
+  ],
+  "aliases": [
+   "ichinose"
+  ],
+  "series": "classroom of the elite"
+ },
+ {
+  "en": "ibuki mio",
+  "zh": [
+   "伊吹澪"
+  ],
+  "aliases": [
+   "ibuki"
+  ],
+  "series": "classroom of the elite"
+ },
+ {
+  "en": "sakura airi",
+  "zh": [
+   "佐仓爱里"
+  ],
+  "aliases": [
+   "airi"
+  ],
+  "series": "classroom of the elite"
+ },
+ {
+  "en": "shiina hiyori",
+  "zh": [
+   "椎名日和"
+  ],
+  "aliases": [
+   "hiyori"
+  ],
+  "series": "classroom of the elite"
+ }
+]
